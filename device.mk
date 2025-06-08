@@ -7,6 +7,12 @@
 # Fingerprint
 TARGET_HAS_UDFPS := true
 
+# Call the Dolby setup
+TARGET_USES_DOLBY := true
+ifeq ($(TARGET_USES_DOLBY),true)
+$(call inherit-product, hardware/dolby/dolby.mk)
+endif
+
 # Inherit from sm8250-common
 $(call inherit-product, device/xiaomi/sm8250-common/kona.mk)
 
