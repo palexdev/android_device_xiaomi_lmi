@@ -34,6 +34,10 @@ PRODUCT_PACKAGES += \
     libmegface \
     libpiex_shim
 
+# Camera shim
+PRODUCT_PACKAGES += \
+    libgui_camera_shim
+
 # Camera motor
 PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.motor@1.0-service.xml
