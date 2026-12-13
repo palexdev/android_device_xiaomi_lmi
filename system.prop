@@ -1,4 +1,5 @@
 ro.product.marketname=Poco F2 Pro
+ro.product.mod_device=lmi_global
 ro.infinity.soc=Snapdragon 865
 ro.infinity.battery=4700 mAh
 ro.infinity.display=6.67", 60Hz, 2400x1080
