@@ -73,3 +73,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/xiaomi/lmi/lmi-vendor.mk)
+
+# MIUI Camera
+$(call inherit-product-if-exists, vendor/xiaomi/lmi-miuicamera/config.mk)
